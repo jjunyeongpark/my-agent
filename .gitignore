@@ -1,0 +1,10 @@
+# 개인 설정 (각자 PC에만 둡니다)
+.claude/settings.local.json
+
+# 각자 쓴 초안은 올리지 않습니다. 예시 1개만 남깁니다.
+outputs/*
+!outputs/2026-12-11-부모님-오리탕.md
+
+# OS 찌꺼기
+.DS_Store
+Thumbs.db
