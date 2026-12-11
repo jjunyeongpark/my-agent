@@ -71,7 +71,7 @@ outputs/2026-12-11-부모님-오리탕.md
 | `README.md` | 지금 보는 사용 설명서 |
 | `CLAUDE.md` | 에이전트가 지키는 규칙 (말투, 글 구조, 사실 확인) |
 | `.claude/skills/blog-draft/` | 초안을 쓰는 순서 (스킬) |
-| `.claude/settings.json` | 권한 설정 — 초안(`outputs/`)은 바로 쓰고, 규칙·자료는 고칠 때마다 허용을 묻습니다 |
+| `.claude/settings.json` | 권한 설정 — 클로드는 초안(`outputs/`)만 쓰고, 규칙·자료·설정은 못 고칩니다 (직접 고치세요) |
 | `.claude/hooks/check-draft.js` | 초안이 저장될 때마다 형식(제목 5개, 사진 자리, 빈 줄 2줄 등)을 검사합니다 |
 | `data/` | 글을 쓸 때 참고하는 자료 — 우리 팀 고객 설명, 참고 글 제목 |
 | `outputs/` | 완성된 초안이 저장되는 곳 |

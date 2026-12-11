@@ -6,6 +6,9 @@
       "Bash(node .claude/hooks/check-draft.js:*)"
     ],
     "deny": [
+      "Edit(./CLAUDE.md)",
+      "Edit(./data/**)",
+      "Edit(./.claude/**)",
       "Bash(git push:*)"
     ]
   },
